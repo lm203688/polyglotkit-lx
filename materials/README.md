@@ -1,4 +1,4 @@
-# LingoKit
+# PolyglotKit
 > Local-first AI translation and language workbench
 Paste or import text, keep your terminology consistent, and bring your own Gemini key to translate, check terminology, and proofread. Text stays on your device. No servers, no accounts, no telemetry.
 ## Features
