@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Paste or import text, keep your terminology consistent, and bring your own Gemini key to translate, check terminology, and proofread. Text stays on your device. No servers, no accounts, no telemetry." />
-  <title>LingoKit — Local-first CSV analysis with AI insights</title>
+  <title>LingoKit — Local-first AI translation and language workbench</title>
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="icons/icon-192.svg" />
   <link rel="apple-touch-icon" href="icons/icon-192.svg" />
@@ -18,7 +18,7 @@
       <img src="icons/icon-44.svg" alt="" width="28" height="28" />
       <div>
         <h1>LingoKit</h1>
-        <p class="tagline">Local-first CSV analysis with AI insights</p>
+        <p class="tagline">Local-first AI translation and language workbench</p>
       </div>
     </div>
     <nav id="nav"></nav>
@@ -27,7 +27,7 @@
   <main id="module-mount"></main>
 
   <footer>
-    <p class="muted">LingoKit — Local-first CSV analysis with AI insights. All data stays on your device.</p>
+    <p class="muted">LingoKit — Local-first AI translation and language workbench. All data stays on your device.</p>
   </footer>
 
   <script>window.PRODUCT_CONFIG = {"name":"LingoKit","modules":["db","gemini-extract","settings","limit","lingokit","pro"],"primaryTab":"lingokit","modulesCfg":{"db":{"name":"lingokit","version":1,"stores":[{"name":"terms","keyPath":"id","autoIncrement":true,"indexes":[{"name":"src","keyPath":"src"}]},{"name":"history","keyPath":"id","autoIncrement":true,"indexes":[{"name":"createdAt","keyPath":"createdAt"}]}]},"settings":{"storageKey":"lingokit_ai_key","providers":[{"id":"gemini","label":"Gemini","supported":true},{"id":"openai","label":"OpenAI","supported":false},{"id":"anthropic","label":"Anthropic","supported":false}]},"limit":{"prefix":"lingokit_ai_","max":20},"lingokit":{}},"ai":{"required":["summary"],"prompt":"You are a translation and proofreading assistant. Translate and proofread only the text provided. Do not claim certified, professional, or legal translation quality, and do not invent terminology, context, or meaning. Keep any terminology pairs you are given. Respond with JSON only: {\"summary\":\"the result (translation or short note)\",\"issues\":[{\"text\":\"source phrase\",\"suggestion\":\"suggested change\",\"reason\":\"why\"}]}. Return JSON only.","mock":{"summary":"Demo output - runs offline and does not use an AI model. Add your own Gemini key in Settings for real translations.","issues":[{"text":"translation","suggestion":"a real translation","reason":"offline preview only"}]}},"vendorFsrs":false,"vendorPdfjs":false,"buyoutLink":"https://snapmark-t3-checkout.pages.dev/?priceId=pri_01madsmjb24bx0wm8km4r3qn4n&product=lingokit","proKey":"lingokit","proPrice":"14.99","about":{"name":"LingoKit","body":"<p>LingoKit is a local-first tool. Translate and check terminology on your device. No accounts, no servers, no telemetry.</p><h3>AI</h3><p>AI features use a bring-your-own-key model: requests go directly from your browser to the provider you configure (Gemini in v1). We are not in the middle, we do not store your key, and your key is held only for the session.</p><h3>Limits</h3><p>Free plan includes unlimited core features and up to ~20 AI per month (soft limit). Pro removes the AI limit and adds export.</p><h3>Scope</h3><p>LingoKit is an AI-assisted translation and language workbench for text you paste or import. It translates text using a third-party AI model you configure and offers terminology consistency and proofreading suggestions. Translations and suggestions are machine-generated, informational only, and may contain errors. They are not certified, professional, or legal translations and are not a substitute for a qualified human translator. You are responsible for reviewing output before publishing or relying on it.</p>"}};</script>
