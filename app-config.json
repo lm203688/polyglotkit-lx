@@ -1,14 +1,14 @@
 {
-  "name": "LingoKit",
+  "name": "PolyglotKit",
   "modules": [
     "db",
     "gemini-extract",
     "settings",
     "limit",
-    "lingokit",
+    "polyglotkit",
     "pro"
   ],
-  "primaryTab": "lingokit",
+  "primaryTab": "polyglotkit",
   "modulesCfg": {
     "db": {
       "name": "lingokit",
@@ -62,7 +62,7 @@
       "prefix": "lingokit_ai_",
       "max": 20
     },
-    "lingokit": {}
+    "polyglotkit": {}
   },
   "ai": {
     "required": [
@@ -86,7 +86,7 @@
   "proKey": "lingokit",
   "proPrice": "14.99",
   "about": {
-    "name": "LingoKit",
-    "body": "<p>LingoKit is a local-first tool. Translate and check terminology on your device. No accounts, no servers, no telemetry.</p><h3>AI</h3><p>AI features use a bring-your-own-key model: requests go directly from your browser to the provider you configure (Gemini in v1). We are not in the middle, we do not store your key, and your key is held only for the session.</p><h3>Limits</h3><p>Free plan includes unlimited core features and up to ~20 AI per month (soft limit). Pro removes the AI limit and adds export.</p><h3>Scope</h3><p>LingoKit is an AI-assisted translation and language workbench for text you paste or import. It translates text using a third-party AI model you configure and offers terminology consistency and proofreading suggestions. Translations and suggestions are machine-generated, informational only, and may contain errors. They are not certified, professional, or legal translations and are not a substitute for a qualified human translator. You are responsible for reviewing output before publishing or relying on it.</p>"
+    "name": "PolyglotKit",
+    "body": "<p>PolyglotKit is a local-first tool. Translate and check terminology on your device. No accounts, no servers, no telemetry.</p><h3>AI</h3><p>AI features use a bring-your-own-key model: requests go directly from your browser to the provider you configure (Gemini in v1). We are not in the middle, we do not store your key, and your key is held only for the session.</p><h3>Limits</h3><p>Free plan includes unlimited core features and up to ~20 AI per month (soft limit). Pro removes the AI limit and adds export.</p><h3>Scope</h3><p>PolyglotKit is an AI-assisted translation and language workbench for text you paste or import. It translates text using a third-party AI model you configure and offers terminology consistency and proofreading suggestions. Translations and suggestions are machine-generated, informational only, and may contain errors. They are not certified, professional, or legal translations and are not a substitute for a qualified human translator. You are responsible for reviewing output before publishing or relying on it.</p>"
   }
 }
