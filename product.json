@@ -1,0 +1,114 @@
+{
+  "name": "LingoKit",
+  "shortName": "LingoKit",
+  "tagline": "Local-first AI translation and language workbench",
+  "description": "Paste or import text, keep your terminology consistent, and bring your own Gemini key to translate, check terminology, and proofread. Text stays on your device. No servers, no accounts, no telemetry.",
+  "theme": "#0e7490",
+  "category": "Productivity",
+  "price": 14.99,
+  "currency": "USD",
+  "platforms": [
+    "PWA",
+    "Microsoft Store"
+  ],
+  "iconShape": "card",
+  "free": {
+    "text": "Unlimited manual term pairs and local history, plus up to ~20 AI runs per month",
+    "aiLimit": "up to ~20 AI runs per month"
+  },
+  "pro": {
+    "text": "Everything in Free, unlimited AI runs and export of your translation notes",
+    "price": "$14.99 once"
+  },
+  "features": [
+    "Paste text or import a .txt file and keep it on your device",
+    "Terminology pairs: add the words you always want translated the same way, applied locally without AI",
+    "AI translation with a target language (bring your own Gemini key)",
+    "AI terminology consistency check and proofreading suggestions",
+    "Export your translation notes (Pro)",
+    "All data stays on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    {
+      "label": "Storage",
+      "value": "100% on-device (IndexedDB); nothing is uploaded"
+    },
+    {
+      "label": "AI",
+      "value": "Bring-your-own-key Gemini - we are not in the middle"
+    },
+    {
+      "label": "Output",
+      "value": "Machine-generated and informational only; review before use"
+    },
+    {
+      "label": "Price",
+      "value": "$14.99 one-time (Pro); Free tier with soft limits"
+    },
+    {
+      "label": "Privacy",
+      "value": "No servers, no accounts, no telemetry"
+    }
+  ],
+  "comparison": {
+    "title": "LingoKit vs subscription tools",
+    "headers": [
+      "LingoKit",
+      "Subscription tools"
+    ],
+    "rows": [
+      [
+        "$14.99 once",
+        "$10-30/month"
+      ],
+      [
+        "100% on-device",
+        "Cloud account required"
+      ],
+      [
+        "AI with your own key",
+        "AI bundled in the subscription"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "What are the limits of LingoKit output?",
+      "a": "No. LingoKit is an AI-assisted translation and language workbench for text you paste or import. Translations and suggestions are machine-generated, informational only, and may contain errors. They are not certified, professional, or legal translations and are not a substitute for a qualified human translator. You are responsible for reviewing output before publishing or relying on it."
+    },
+    {
+      "q": "Where is my data stored?",
+      "a": "On your device in IndexedDB. Nothing is uploaded to us, and the app works offline."
+    },
+    {
+      "q": "How does the AI translation work?",
+      "a": "It uses a bring-your-own-key model. Your text is sent straight from your browser to the provider you configure (Gemini); we are not in the middle and we do not store the request."
+    },
+    {
+      "q": "Is there a free version?",
+      "a": "Yes - unlimited manual term pairs and local history are free, plus up to ~20 AI runs per month. Pro unlocks unlimited AI runs and export."
+    },
+    {
+      "q": "How much is Pro?",
+      "a": "$14.99 one-time, no subscription."
+    }
+  ],
+  "differentiator": "One-time price + a fully on-device tool + AI translation with terminology consistency.",
+  "keywords": [
+    "ai translation",
+    "translate text",
+    "terminology consistency",
+    "proofread",
+    "language workbench",
+    "local",
+    "offline",
+    "privacy",
+    "bring your own key",
+    "translation"
+  ],
+  "jsonldType": "SoftwareApplication",
+  "social": "LingoKit: Local-first AI translation and language workbench, $14.99 once.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": []
+}
