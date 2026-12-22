@@ -1,6 +1,6 @@
 /* Factory skeleton service worker: offline-first shell caching.
    Caches the shell on install; every same-origin GET is cached on first fetch (cache-first). */
-const CACHE = 'lingokit-v1';
+const CACHE = 'polyglotkit-v1';
 const ASSETS = [
   './',
   './index.html',
@@ -12,7 +12,7 @@ const ASSETS = [
   './js/modules/gemini-extract.js',
   './js/modules/settings.js',
   './js/modules/limit.js',
-  './js/modules/lingokit.js',
+  './js/modules/polyglotkit.js',
   './js/modules/pro.js',
   './icons/icon-44.svg',
   './icons/icon-192.svg',
