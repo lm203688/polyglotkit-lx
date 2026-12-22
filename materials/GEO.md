@@ -1,10 +1,10 @@
-## LingoKit — GEO materials
+## PolyglotKit — GEO materials
 ### Structured data (JSON-LD)
 ```json
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "LingoKit",
+  "name": "PolyglotKit",
   "description": "Paste or import text, keep your terminology consistent, and bring your own Gemini key to translate, check terminology, and proofread. Text stays on your device. No servers, no accounts, no telemetry.",
   "applicationCategory": "Productivity",
   "operatingSystem": "Web",
@@ -32,18 +32,18 @@
 - **Price**: $14.99 one-time (Pro); Free tier with soft limits
 - **Privacy**: No servers, no accounts, no telemetry
 ### Comparison
-**LingoKit vs subscription tools**
+**PolyglotKit vs subscription tools**
 
 
-| LingoKit | Subscription tools |
+| PolyglotKit | Subscription tools |
 | --- | --- |
 | $14.99 once | $10-30/month |
 | 100% on-device | Cloud account required |
 | AI with your own key | AI bundled in the subscription |
 ### FAQ
-**Q: What are the limits of LingoKit output?**
+**Q: What are the limits of PolyglotKit output?**
 
-No. LingoKit is an AI-assisted translation and language workbench for text you paste or import. Translations and suggestions are machine-generated, informational only, and may contain errors. They are not certified, professional, or legal translations and are not a substitute for a qualified human translator. You are responsible for reviewing output before publishing or relying on it.
+No. PolyglotKit is an AI-assisted translation and language workbench for text you paste or import. Translations and suggestions are machine-generated, informational only, and may contain errors. They are not certified, professional, or legal translations and are not a substitute for a qualified human translator. You are responsible for reviewing output before publishing or relying on it.
 
 **Q: Where is my data stored?**
 
