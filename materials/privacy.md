@@ -1,4 +1,4 @@
-# LingoKit — Privacy Policy
+# PolyglotKit — Privacy Policy
 
 All data you enter is stored locally on your device (IndexedDB). We do not run servers, do not create accounts, and do not collect telemetry. We cannot see the data you enter; it stays on your device.
 
