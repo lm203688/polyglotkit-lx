@@ -1,6 +1,6 @@
 {
-  "name": "LingoKit",
-  "short_name": "LingoKit",
+  "name": "PolyglotKit",
+  "short_name": "PolyglotKit",
   "description": "Paste or import text, keep your terminology consistent, and bring your own Gemini key to translate, check terminology, and proofread. Text stays on your device. No servers, no accounts, no telemetry.",
   "start_url": "./index.html",
   "display": "standalone",
