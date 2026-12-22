@@ -1,6 +1,6 @@
 {
-  "name": "LingoKit",
-  "shortName": "LingoKit",
+  "name": "PolyglotKit",
+  "shortName": "PolyglotKit",
   "tagline": "Local-first AI translation and language workbench",
   "description": "Paste or import text, keep your terminology consistent, and bring your own Gemini key to translate, check terminology, and proofread. Text stays on your device. No servers, no accounts, no telemetry.",
   "theme": "#0e7490",
@@ -52,9 +52,9 @@
     }
   ],
   "comparison": {
-    "title": "LingoKit vs subscription tools",
+    "title": "PolyglotKit vs subscription tools",
     "headers": [
-      "LingoKit",
+      "PolyglotKit",
       "Subscription tools"
     ],
     "rows": [
@@ -74,8 +74,8 @@
   },
   "faq": [
     {
-      "q": "What are the limits of LingoKit output?",
-      "a": "No. LingoKit is an AI-assisted translation and language workbench for text you paste or import. Translations and suggestions are machine-generated, informational only, and may contain errors. They are not certified, professional, or legal translations and are not a substitute for a qualified human translator. You are responsible for reviewing output before publishing or relying on it."
+      "q": "What are the limits of PolyglotKit output?",
+      "a": "No. PolyglotKit is an AI-assisted translation and language workbench for text you paste or import. Translations and suggestions are machine-generated, informational only, and may contain errors. They are not certified, professional, or legal translations and are not a substitute for a qualified human translator. You are responsible for reviewing output before publishing or relying on it."
     },
     {
       "q": "Where is my data stored?",
@@ -108,7 +108,7 @@
     "translation"
   ],
   "jsonldType": "SoftwareApplication",
-  "social": "LingoKit: Local-first AI translation and language workbench, $14.99 once.",
+  "social": "PolyglotKit: Local-first AI translation and language workbench, $14.99 once.",
   "ai": "Google Gemini (bring your own key)",
   "crossLinks": []
 }
